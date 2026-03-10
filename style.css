@@ -17,7 +17,14 @@
     text-align: center;
 }
 .institute>.institute-name{
-    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    /* font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif; */
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color:rgb(9, 9, 124);
+    padding: 0;
+    margin: 0;
+}
+.institute>.color-alert{
+    color: orange;
 }
 .institute>.logo{
     width: 50px;
@@ -28,15 +35,22 @@
     justify-content: center;
     align-items: center;
     flex-direction: column;
+    margin-top: 23px;
+}
+.profile-container>.name{
+    margin: 0;
+    padding: 5px;
+}
+.profile-container>.dept{
+    margin: 0;
+    padding: 0x;
 }
 .profile-container>.user-profile{
     width:150px;
 }
 .student-info{
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
     text-align: center;
+    margin-top: 20px;
 }
 .student-info>p{
     margin: 5px;
